@@ -1,5 +1,7 @@
 # 📧 myl
 
+[![circus](https://build.brkn.lol/badge/myl.svg)](https://build.brkn.lol/badge/myl)
+
 myl is a dead simple IMAP CLI client hosted on GitHub at
 https://github.com/pschmitt/myl
 
